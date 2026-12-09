@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 24 |
-| Implementations stored | 24 |
+| Problems archived | 25 |
+| Implementations stored | 25 |
 | Platforms | 1 |
 | Languages | 1 |
 
@@ -17,9 +17,9 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 1 | 4.2% |
-| Medium | 22 | 91.7% |
-| Hard | 1 | 4.2% |
+| Easy | 2 | 8% |
+| Medium | 22 | 88% |
+| Hard | 1 | 4% |
 | Unknown | 0 | 0% |
 
 ## Statistics
@@ -32,27 +32,29 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 58.3% |
-| Arrays | 3 | 12.5% |
-| Heap | 1 | 4.2% |
-| Strings | 6 | 25% |
+| Algorithms | 14 | 56% |
+| Arrays | 3 | 12% |
+| Heap | 1 | 4% |
+| Math | 1 | 4% |
+| Strings | 6 | 24% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `python` | 24 | 100% |
+| `python` | 25 | 100% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
-| LeetCode | 24 |
+| LeetCode | 25 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [509. Fibonacci Number](./LeetCode/Math/0509-fibonacci-number/solution.py) | Math | Easy | `python` | 2026-12-09 |
 | LeetCode | [242. Valid Anagram](./LeetCode/Strings/0242-valid-anagram/solution.py) | Strings | Easy | `python` | 2026-12-09 |
 | LeetCode | [2301. Match Substring After Replacement](./LeetCode/Strings/2301-match-substring-after-replacement/solution.py) | Strings | Hard | `python` | 2026-12-09 |
 | LeetCode | [2256. Minimum Average Difference](./LeetCode/Arrays/2256-minimum-average-difference/solution.py) | Arrays | Medium | `python` | 2026-12-08 |
@@ -62,7 +64,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 | LeetCode | [First Matching Character From Both Ends](./LeetCode/Algorithms/first-matching-character-from-both-ends/first-matching-character-from-both-ends-accepted.py) | Algorithms | Medium | `python` | 2026-12-04 |
 | LeetCode | [Sort Items by Groups Respecting Dependencies](./LeetCode/Algorithms/sort-items-by-groups-respecting-dependencies/sort-items-by-groups-respecting-dependencies-accepted.py) | Algorithms | Medium | `python` | 2026-12-03 |
 | LeetCode | [Smallest String With Swaps](./LeetCode/Strings/smallest-string-with-swaps/smallest-string-with-swaps-accepted.py) | Strings | Medium | `python` | 2026-12-02 |
-| LeetCode | [Ugly Number III](./LeetCode/Algorithms/ugly-number-iii/ugly-number-iii-accepted.py) | Algorithms | Medium | `python` | 2026-12-01 |
 
 ## Repository Navigation
 
