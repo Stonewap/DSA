@@ -48,7 +48,7 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Platform | Problems |
 | :--- | :--- |
-| LeetCode | 25 |
+| LeetCode | 81 |
 
 ## Recent Problems
 
