@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 22 |
-| Implementations stored | 22 |
+| Problems archived | 23 |
+| Implementations stored | 23 |
 | Platforms | 1 |
 | Languages | 1 |
 
@@ -18,8 +18,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
 | Easy | 0 | 0% |
-| Medium | 22 | 100% |
-| Hard | 0 | 0% |
+| Medium | 22 | 95.7% |
+| Hard | 1 | 4.3% |
 | Unknown | 0 | 0% |
 
 ## Statistics
@@ -32,27 +32,28 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 63.6% |
-| Arrays | 3 | 13.6% |
-| Heap | 1 | 4.5% |
-| Strings | 4 | 18.2% |
+| Algorithms | 14 | 60.9% |
+| Arrays | 3 | 13% |
+| Heap | 1 | 4.3% |
+| Strings | 5 | 21.7% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `python` | 22 | 100% |
+| `python` | 23 | 100% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
-| LeetCode | 22 |
+| LeetCode | 23 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [2301. Match Substring After Replacement](./LeetCode/Strings/2301-match-substring-after-replacement/solution.py) | Strings | Hard | `python` | 2026-12-09 |
 | LeetCode | [2256. Minimum Average Difference](./LeetCode/Arrays/2256-minimum-average-difference/solution.py) | Arrays | Medium | `python` | 2026-12-08 |
 | LeetCode | [2086. Minimum Number of Food Buckets to Feed the Hamsters](./LeetCode/Strings/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.py) | Strings | Medium | `python` | 2026-12-07 |
 | LeetCode | [Valid Arrangement of Pairs](./LeetCode/Algorithms/valid-arrangement-of-pairs/valid-arrangement-of-pairs-accepted.py) | Algorithms | Medium | `python` | 2026-12-06 |
@@ -62,7 +63,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 | LeetCode | [Smallest String With Swaps](./LeetCode/Strings/smallest-string-with-swaps/smallest-string-with-swaps-accepted.py) | Strings | Medium | `python` | 2026-12-02 |
 | LeetCode | [Ugly Number III](./LeetCode/Algorithms/ugly-number-iii/ugly-number-iii-accepted.py) | Algorithms | Medium | `python` | 2026-12-01 |
 | LeetCode | [Apply Discount Every n Orders](./LeetCode/Algorithms/apply-discount-every-n-orders/apply-discount-every-n-orders-accepted.py) | Algorithms | Medium | `python` | 2026-11-30 |
-| LeetCode | [Process Restricted Friend Requests](./LeetCode/Algorithms/process-restricted-friend-requests/process-restricted-friend-requests-accepted.py) | Algorithms | Medium | `python` | 2026-11-29 |
 
 ## Repository Navigation
 
@@ -71,6 +71,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 ---
 
-Last updated: 2026-12-08 (UTC)
+Last updated: 2026-12-09 (UTC)
 
 <!-- dsasync:portfolio-root -->
