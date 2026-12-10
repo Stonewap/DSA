@@ -2,8 +2,8 @@
 
 ## Summary
 
-- Problems archived: **25**
-- Implementations stored: **25**
+- Problems archived: **26**
+- Implementations stored: **26**
 - Platforms covered: **1**
 - Languages used: **1**
 
@@ -11,29 +11,30 @@
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 2 | 8% |
-| Medium | 22 | 88% |
-| Hard | 1 | 4% |
+| Easy | 2 | 7.7% |
+| Medium | 23 | 88.5% |
+| Hard | 1 | 3.8% |
 | Unknown | 0 | 0% |
 
 ## Topic Progress
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 56% |
-| Arrays | 3 | 12% |
-| Heap | 1 | 4% |
-| Math | 1 | 4% |
-| Strings | 6 | 24% |
+| Algorithms | 14 | 53.8% |
+| Arrays | 4 | 15.4% |
+| Heap | 1 | 3.8% |
+| Math | 1 | 3.8% |
+| Strings | 6 | 23.1% |
 
 ## Language Breakdown
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `python` | 25 | 100% |
+| `python` | 26 | 100% |
 
 ## Recent Additions
 
+- **LeetCode** — 2295. Replace Elements in an Array (`python`, 2026-12-10)
 - **LeetCode** — 509. Fibonacci Number (`python`, 2026-12-09)
 - **LeetCode** — 242. Valid Anagram (`python`, 2026-12-09)
 - **LeetCode** — 2301. Match Substring After Replacement (`python`, 2026-12-09)
@@ -43,6 +44,5 @@
 - **LeetCode** — Resulting String After Adjacent Removals (`python`, 2026-12-05)
 - **LeetCode** — First Matching Character From Both Ends (`python`, 2026-12-04)
 - **LeetCode** — Sort Items by Groups Respecting Dependencies (`python`, 2026-12-03)
-- **LeetCode** — Smallest String With Swaps (`python`, 2026-12-02)
 
-Last updated: 2026-12-09 (UTC)
+Last updated: 2026-12-10 (UTC)
