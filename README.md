@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 29 |
-| Implementations stored | 29 |
+| Problems archived | 30 |
+| Implementations stored | 30 |
 | Platforms | 2 |
 | Languages | 1 |
 
@@ -17,10 +17,10 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 2 | 6.9% |
-| Medium | 24 | 82.8% |
-| Hard | 2 | 6.9% |
-| Unknown | 1 | 3.4% |
+| Easy | 3 | 10% |
+| Medium | 24 | 80% |
+| Hard | 2 | 6.7% |
+| Unknown | 1 | 3.3% |
 
 ## Statistics
 
@@ -32,31 +32,32 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 48.3% |
-| Arrays | 4 | 13.8% |
-| Heap | 1 | 3.4% |
-| Math | 1 | 3.4% |
-| Strings | 6 | 20.7% |
-| Two-Pointers | 1 | 3.4% |
-| Uncategorized | 2 | 6.9% |
+| Algorithms | 14 | 46.7% |
+| Arrays | 4 | 13.3% |
+| Heap | 1 | 3.3% |
+| Math | 1 | 3.3% |
+| Strings | 7 | 23.3% |
+| Two-Pointers | 1 | 3.3% |
+| Uncategorized | 2 | 6.7% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `python` | 29 | 100% |
+| `python` | 30 | 100% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
 | GFG | 2 |
-| LeetCode | 27 |
+| LeetCode | 28 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [1844. Replace All Digits with Characters](./LeetCode/Strings/1844-replace-all-digits-with-characters/solution.py) | Strings | Easy | `python` | 2026-12-13 |
 | GFG | [2. Senior AWS Data Engineer](./GeeksforGeeks/General/0002-senior-aws-data-engineer/senior-aws-data-engineer-optimal.py) | Uncategorized | Hard | `python` | 2026-12-13 |
 | GFG | [1. Floyd's Triangle](./GeeksforGeeks/General/0001-floyd-s-triangle/solution.py) | Uncategorized | Unknown | `python` | 2026-12-13 |
 | LeetCode | [3983. Subsequence After One Replacement](./LeetCode/Two-Pointers/3983-subsequence-after-one-replacement/solution.py) | Two-Pointers | Medium | `python` | 2026-12-11 |
@@ -66,7 +67,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 | LeetCode | [2301. Match Substring After Replacement](./LeetCode/Strings/2301-match-substring-after-replacement/solution.py) | Strings | Hard | `python` | 2026-12-09 |
 | LeetCode | [2256. Minimum Average Difference](./LeetCode/Arrays/2256-minimum-average-difference/solution.py) | Arrays | Medium | `python` | 2026-12-08 |
 | LeetCode | [2086. Minimum Number of Food Buckets to Feed the Hamsters](./LeetCode/Strings/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.py) | Strings | Medium | `python` | 2026-12-07 |
-| LeetCode | [Valid Arrangement of Pairs](./LeetCode/Algorithms/valid-arrangement-of-pairs/valid-arrangement-of-pairs-accepted.py) | Algorithms | Medium | `python` | 2026-12-06 |
 
 ## Repository Navigation
 
