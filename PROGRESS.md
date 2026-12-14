@@ -2,8 +2,8 @@
 
 ## Summary
 
-- Problems archived: **30**
-- Implementations stored: **30**
+- Problems archived: **31**
+- Implementations stored: **31**
 - Platforms covered: **2**
 - Languages used: **1**
 
@@ -11,31 +11,32 @@
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 3 | 10% |
-| Medium | 24 | 80% |
-| Hard | 2 | 6.7% |
-| Unknown | 1 | 3.3% |
+| Easy | 3 | 9.7% |
+| Medium | 24 | 77.4% |
+| Hard | 3 | 9.7% |
+| Unknown | 1 | 3.2% |
 
 ## Topic Progress
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 46.7% |
-| Arrays | 4 | 13.3% |
-| Heap | 1 | 3.3% |
-| Math | 1 | 3.3% |
-| Strings | 7 | 23.3% |
-| Two-Pointers | 1 | 3.3% |
-| Uncategorized | 2 | 6.7% |
+| Algorithms | 14 | 45.2% |
+| Arrays | 5 | 16.1% |
+| Heap | 1 | 3.2% |
+| Math | 1 | 3.2% |
+| Strings | 7 | 22.6% |
+| Two-Pointers | 1 | 3.2% |
+| Uncategorized | 2 | 6.5% |
 
 ## Language Breakdown
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `python` | 30 | 100% |
+| `python` | 31 | 100% |
 
 ## Recent Additions
 
+- **LeetCode** — 2088. Count Fertile Pyramids in a Land (`python`, 2026-12-14)
 - **LeetCode** — 1844. Replace All Digits with Characters (`python`, 2026-12-13)
 - **GFG** — 2. Senior AWS Data Engineer (`python`, 2026-12-13)
 - **GFG** — 1. Floyd's Triangle (`python`, 2026-12-13)
@@ -45,6 +46,5 @@
 - **LeetCode** — 242. Valid Anagram (`python`, 2026-12-09)
 - **LeetCode** — 2301. Match Substring After Replacement (`python`, 2026-12-09)
 - **LeetCode** — 2256. Minimum Average Difference (`python`, 2026-12-08)
-- **LeetCode** — 2086. Minimum Number of Food Buckets to Feed the Hamsters (`python`, 2026-12-07)
 
-Last updated: 2026-12-13 (UTC)
+Last updated: 2026-12-14 (UTC)
