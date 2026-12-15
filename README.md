@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 33 |
-| Implementations stored | 33 |
+| Problems archived | 34 |
+| Implementations stored | 34 |
 | Platforms | 2 |
 | Languages | 1 |
 
@@ -17,10 +17,10 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 5 | 15.2% |
-| Medium | 24 | 72.7% |
-| Hard | 3 | 9.1% |
-| Unknown | 1 | 3% |
+| Easy | 5 | 14.7% |
+| Medium | 25 | 73.5% |
+| Hard | 3 | 8.8% |
+| Unknown | 1 | 2.9% |
 
 ## Statistics
 
@@ -32,32 +32,33 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 42.4% |
-| Arrays | 6 | 18.2% |
-| Heap | 1 | 3% |
-| Math | 1 | 3% |
-| Matrix | 1 | 3% |
-| Strings | 7 | 21.2% |
-| Two-Pointers | 1 | 3% |
-| Uncategorized | 2 | 6.1% |
+| Algorithms | 14 | 41.2% |
+| Arrays | 7 | 20.6% |
+| Heap | 1 | 2.9% |
+| Math | 1 | 2.9% |
+| Matrix | 1 | 2.9% |
+| Strings | 7 | 20.6% |
+| Two-Pointers | 1 | 2.9% |
+| Uncategorized | 2 | 5.9% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `python` | 33 | 100% |
+| `python` | 34 | 100% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
 | GFG | 2 |
-| LeetCode | 31 |
+| LeetCode | 32 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [1992. Find All Groups of Farmland](./LeetCode/Arrays/1992-find-all-groups-of-farmland/solution.py) | Arrays | Medium | `python` | 2026-12-15 |
 | LeetCode | [1572. Matrix Diagonal Sum](./LeetCode/Matrix/1572-matrix-diagonal-sum/solution.py) | Matrix | Easy | `python` | 2026-12-15 |
 | LeetCode | [35. Search Insert Position](./LeetCode/Arrays/0035-search-insert-position/solution.py) | Arrays | Easy | `python` | 2026-12-15 |
 | LeetCode | [2088. Count Fertile Pyramids in a Land](./LeetCode/Arrays/2088-count-fertile-pyramids-in-a-land/solution.py) | Arrays | Hard | `python` | 2026-12-14 |
@@ -67,7 +68,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 | LeetCode | [3983. Subsequence After One Replacement](./LeetCode/Two-Pointers/3983-subsequence-after-one-replacement/solution.py) | Two-Pointers | Medium | `python` | 2026-12-11 |
 | LeetCode | [2295. Replace Elements in an Array](./LeetCode/Arrays/2295-replace-elements-in-an-array/solution.py) | Arrays | Medium | `python` | 2026-12-10 |
 | LeetCode | [509. Fibonacci Number](./LeetCode/Math/0509-fibonacci-number/solution.py) | Math | Easy | `python` | 2026-12-09 |
-| LeetCode | [242. Valid Anagram](./LeetCode/Strings/0242-valid-anagram/solution.py) | Strings | Easy | `python` | 2026-12-09 |
 
 ## Repository Navigation
 
