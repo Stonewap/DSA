@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 36 |
-| Implementations stored | 36 |
+| Problems archived | 37 |
+| Implementations stored | 37 |
 | Platforms | 2 |
 | Languages | 1 |
 
@@ -17,10 +17,10 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 5 | 13.9% |
-| Medium | 27 | 75% |
-| Hard | 3 | 8.3% |
-| Unknown | 1 | 2.8% |
+| Easy | 5 | 13.5% |
+| Medium | 27 | 73% |
+| Hard | 4 | 10.8% |
+| Unknown | 1 | 2.7% |
 
 ## Statistics
 
@@ -32,32 +32,33 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 38.9% |
-| Arrays | 9 | 25% |
-| Heap | 1 | 2.8% |
-| Math | 1 | 2.8% |
-| Matrix | 1 | 2.8% |
-| Strings | 7 | 19.4% |
-| Two-Pointers | 1 | 2.8% |
-| Uncategorized | 2 | 5.6% |
+| Algorithms | 14 | 37.8% |
+| Arrays | 10 | 27% |
+| Heap | 1 | 2.7% |
+| Math | 1 | 2.7% |
+| Matrix | 1 | 2.7% |
+| Strings | 7 | 18.9% |
+| Two-Pointers | 1 | 2.7% |
+| Uncategorized | 2 | 5.4% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `python` | 36 | 100% |
+| `python` | 37 | 100% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
 | GFG | 2 |
-| LeetCode | 34 |
+| LeetCode | 35 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [3500. Minimum Cost to Divide Array Into Subarrays](./LeetCode/Arrays/3500-minimum-cost-to-divide-array-into-subarrays/solution.py) | Arrays | Hard | `python` | 2026-12-18 |
 | LeetCode | [3872. Longest Arithmetic Sequence After Changing At Most One Element](./LeetCode/Arrays/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/solution.py) | Arrays | Medium | `python` | 2026-12-17 |
 | LeetCode | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](./LeetCode/Arrays/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/solution.py) | Arrays | Medium | `python` | 2026-12-16 |
 | LeetCode | [1992. Find All Groups of Farmland](./LeetCode/Arrays/1992-find-all-groups-of-farmland/solution.py) | Arrays | Medium | `python` | 2026-12-15 |
@@ -67,7 +68,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 | LeetCode | [1844. Replace All Digits with Characters](./LeetCode/Strings/1844-replace-all-digits-with-characters/solution.py) | Strings | Easy | `python` | 2026-12-13 |
 | GFG | [2. Senior AWS Data Engineer](./GeeksforGeeks/General/0002-senior-aws-data-engineer/senior-aws-data-engineer-optimal.py) | Uncategorized | Hard | `python` | 2026-12-13 |
 | GFG | [1. Floyd's Triangle](./GeeksforGeeks/General/0001-floyd-s-triangle/solution.py) | Uncategorized | Unknown | `python` | 2026-12-13 |
-| LeetCode | [3983. Subsequence After One Replacement](./LeetCode/Two-Pointers/3983-subsequence-after-one-replacement/solution.py) | Two-Pointers | Medium | `python` | 2026-12-11 |
 
 ## Repository Navigation
 
@@ -76,6 +76,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 ---
 
-Last updated: 2026-12-17 (UTC)
+Last updated: 2026-12-18 (UTC)
 
 <!-- dsasync:portfolio-root -->
