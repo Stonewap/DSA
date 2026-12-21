@@ -6,33 +6,33 @@
   <text x="20" y="70" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Algorithms</text>
   <rect x="210" y="59" width="340" height="14" rx="4" fill="#141923"/>
   <rect x="210" y="59" width="340" height="14" rx="4" fill="#5ca7a8"/>
-  <text x="562" y="70" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">14 (35.9%)</text>
+  <text x="562" y="70" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">14 (35%)</text>
   <text x="20" y="100" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Arrays</text>
   <rect x="210" y="89" width="340" height="14" rx="4" fill="#141923"/>
   <rect x="210" y="89" width="291" height="14" rx="4" fill="#5ca7a8"/>
-  <text x="562" y="100" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">12 (30.8%)</text>
+  <text x="562" y="100" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">12 (30%)</text>
   <text x="20" y="130" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Heap</text>
   <rect x="210" y="119" width="340" height="14" rx="4" fill="#141923"/>
   <rect x="210" y="119" width="24" height="14" rx="4" fill="#5ca7a8"/>
-  <text x="562" y="130" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1 (2.6%)</text>
+  <text x="562" y="130" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1 (2.5%)</text>
   <text x="20" y="160" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Math</text>
   <rect x="210" y="149" width="340" height="14" rx="4" fill="#141923"/>
   <rect x="210" y="149" width="24" height="14" rx="4" fill="#5ca7a8"/>
-  <text x="562" y="160" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1 (2.6%)</text>
+  <text x="562" y="160" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1 (2.5%)</text>
   <text x="20" y="190" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Matrix</text>
   <rect x="210" y="179" width="340" height="14" rx="4" fill="#141923"/>
   <rect x="210" y="179" width="24" height="14" rx="4" fill="#5ca7a8"/>
-  <text x="562" y="190" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1 (2.6%)</text>
+  <text x="562" y="190" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1 (2.5%)</text>
   <text x="20" y="220" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Strings</text>
   <rect x="210" y="209" width="340" height="14" rx="4" fill="#141923"/>
-  <rect x="210" y="209" width="170" height="14" rx="4" fill="#5ca7a8"/>
-  <text x="562" y="220" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">7 (17.9%)</text>
+  <rect x="210" y="209" width="194" height="14" rx="4" fill="#5ca7a8"/>
+  <text x="562" y="220" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">8 (20%)</text>
   <text x="20" y="250" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Two-Pointers</text>
   <rect x="210" y="239" width="340" height="14" rx="4" fill="#141923"/>
   <rect x="210" y="239" width="24" height="14" rx="4" fill="#5ca7a8"/>
-  <text x="562" y="250" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1 (2.6%)</text>
+  <text x="562" y="250" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1 (2.5%)</text>
   <text x="20" y="280" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Uncategorized</text>
   <rect x="210" y="269" width="340" height="14" rx="4" fill="#141923"/>
   <rect x="210" y="269" width="49" height="14" rx="4" fill="#5ca7a8"/>
-  <text x="562" y="280" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2 (5.1%)</text>
+  <text x="562" y="280" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2 (5%)</text>
 </svg>
