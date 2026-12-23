@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 41 |
-| Implementations stored | 41 |
+| Problems archived | 42 |
+| Implementations stored | 42 |
 | Platforms | 2 |
 | Languages | 1 |
 
@@ -17,9 +17,9 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 7 | 17.1% |
-| Medium | 28 | 68.3% |
-| Hard | 5 | 12.2% |
+| Easy | 7 | 16.7% |
+| Medium | 28 | 66.7% |
+| Hard | 6 | 14.3% |
 | Unknown | 1 | 2.4% |
 
 ## Statistics
@@ -32,32 +32,33 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 34.1% |
-| Arrays | 12 | 29.3% |
+| Algorithms | 14 | 33.3% |
+| Arrays | 12 | 28.6% |
 | Heap | 1 | 2.4% |
 | Math | 1 | 2.4% |
 | Matrix | 1 | 2.4% |
-| Strings | 8 | 19.5% |
+| Strings | 9 | 21.4% |
 | Two-Pointers | 1 | 2.4% |
-| Uncategorized | 3 | 7.3% |
+| Uncategorized | 3 | 7.1% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `python` | 41 | 100% |
+| `python` | 42 | 100% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
 | GFG | 2 |
-| LeetCode | 39 |
+| LeetCode | 40 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [2262. Total Appeal of A String](./LeetCode/Strings/2262-total-appeal-of-a-string/solution.py) | Strings | Hard | `python` | 2026-12-23 |
 | LeetCode | [3545. Minimum Deletions for At Most K Distinct Characters](./LeetCode/General/3545-minimum-deletions-for-at-most-k-distinct-characters/solution.py) | Uncategorized | Easy | `python` | 2026-12-22 |
 | LeetCode | [2060. Check if an Original String Exists Given Two Encoded Strings](./LeetCode/Strings/2060-check-if-an-original-string-exists-given-two-encoded-strings/solution.py) | Strings | Hard | `python` | 2026-12-21 |
 | LeetCode | [2104. Sum of Subarray Ranges](./LeetCode/Arrays/2104-sum-of-subarray-ranges/solution.py) | Arrays | Medium | `python` | 2026-12-20 |
@@ -67,7 +68,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 | LeetCode | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](./LeetCode/Arrays/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/solution.py) | Arrays | Medium | `python` | 2026-12-16 |
 | LeetCode | [1992. Find All Groups of Farmland](./LeetCode/Arrays/1992-find-all-groups-of-farmland/solution.py) | Arrays | Medium | `python` | 2026-12-15 |
 | LeetCode | [1572. Matrix Diagonal Sum](./LeetCode/Matrix/1572-matrix-diagonal-sum/solution.py) | Matrix | Easy | `python` | 2026-12-15 |
-| LeetCode | [35. Search Insert Position](./LeetCode/Arrays/0035-search-insert-position/solution.py) | Arrays | Easy | `python` | 2026-12-15 |
 
 ## Repository Navigation
 
@@ -76,6 +76,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 ---
 
-Last updated: 2026-12-22 (UTC)
+Last updated: 2026-12-23 (UTC)
 
 <!-- dsasync:portfolio-root -->
