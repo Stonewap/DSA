@@ -8,18 +8,18 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 43 |
-| Implementations stored | 43 |
+| Problems archived | 44 |
+| Implementations stored | 44 |
 | Platforms | 2 |
-| Languages | 1 |
+| Languages | 2 |
 
 ## Difficulty Distribution
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 7 | 16.3% |
-| Medium | 29 | 67.4% |
-| Hard | 6 | 14% |
+| Easy | 8 | 18.2% |
+| Medium | 29 | 65.9% |
+| Hard | 6 | 13.6% |
 | Unknown | 1 | 2.3% |
 
 ## Statistics
@@ -32,32 +32,34 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 32.6% |
-| Arrays | 12 | 27.9% |
+| Algorithms | 14 | 31.8% |
+| Arrays | 12 | 27.3% |
 | Heap | 1 | 2.3% |
 | Math | 1 | 2.3% |
 | Matrix | 1 | 2.3% |
-| Strings | 9 | 20.9% |
+| Strings | 9 | 20.5% |
 | Two-Pointers | 1 | 2.3% |
-| Uncategorized | 4 | 9.3% |
+| Uncategorized | 5 | 11.4% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `python` | 43 | 100% |
+| `javascript` | 1 | 2.3% |
+| `python` | 43 | 97.7% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
 | GFG | 2 |
-| LeetCode | 41 |
+| LeetCode | 42 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [2667. Create Hello World Function](./LeetCode/General/2667-create-hello-world-function/solution.js) | Uncategorized | Easy | `javascript` | 2026-12-24 |
 | LeetCode | [319. Bulb Switcher](./LeetCode/General/0319-bulb-switcher/solution.py) | Uncategorized | Medium | `python` | 2026-12-24 |
 | LeetCode | [2262. Total Appeal of A String](./LeetCode/Strings/2262-total-appeal-of-a-string/solution.py) | Strings | Hard | `python` | 2026-12-23 |
 | LeetCode | [3545. Minimum Deletions for At Most K Distinct Characters](./LeetCode/General/3545-minimum-deletions-for-at-most-k-distinct-characters/solution.py) | Uncategorized | Easy | `python` | 2026-12-22 |
@@ -67,7 +69,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 | LeetCode | [3500. Minimum Cost to Divide Array Into Subarrays](./LeetCode/Arrays/3500-minimum-cost-to-divide-array-into-subarrays/solution.py) | Arrays | Hard | `python` | 2026-12-18 |
 | LeetCode | [3872. Longest Arithmetic Sequence After Changing At Most One Element](./LeetCode/Arrays/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/solution.py) | Arrays | Medium | `python` | 2026-12-17 |
 | LeetCode | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](./LeetCode/Arrays/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/solution.py) | Arrays | Medium | `python` | 2026-12-16 |
-| LeetCode | [1992. Find All Groups of Farmland](./LeetCode/Arrays/1992-find-all-groups-of-farmland/solution.py) | Arrays | Medium | `python` | 2026-12-15 |
 
 ## Repository Navigation
 
