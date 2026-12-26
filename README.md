@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 46 |
-| Implementations stored | 46 |
+| Problems archived | 47 |
+| Implementations stored | 47 |
 | Platforms | 2 |
 | Languages | 2 |
 
@@ -17,10 +17,10 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 9 | 19.6% |
-| Medium | 30 | 65.2% |
-| Hard | 6 | 13% |
-| Unknown | 1 | 2.2% |
+| Easy | 10 | 21.3% |
+| Medium | 30 | 63.8% |
+| Hard | 6 | 12.8% |
+| Unknown | 1 | 2.1% |
 
 ## Statistics
 
@@ -32,33 +32,34 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 30.4% |
-| Arrays | 12 | 26.1% |
-| Heap | 1 | 2.2% |
-| Math | 1 | 2.2% |
-| Matrix | 1 | 2.2% |
-| Strings | 9 | 19.6% |
-| Two-Pointers | 1 | 2.2% |
-| Uncategorized | 7 | 15.2% |
+| Algorithms | 14 | 29.8% |
+| Arrays | 12 | 25.5% |
+| Heap | 1 | 2.1% |
+| Math | 1 | 2.1% |
+| Matrix | 1 | 2.1% |
+| Strings | 9 | 19.1% |
+| Two-Pointers | 1 | 2.1% |
+| Uncategorized | 8 | 17% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
 | `javascript` | 2 | 4.3% |
-| `python` | 44 | 95.7% |
+| `python` | 45 | 95.7% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
 | GFG | 2 |
-| LeetCode | 44 |
+| LeetCode | 45 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [3842. Toggle Light Bulbs](./LeetCode/General/3842-toggle-light-bulbs/solution.py) | Uncategorized | Easy | `python` | 2026-12-26 |
 | LeetCode | [672. Bulb Switcher II](./LeetCode/General/0672-bulb-switcher-ii/solution.py) | Uncategorized | Medium | `python` | 2026-12-25 |
 | LeetCode | [2620. Counter](./LeetCode/General/2620-counter/solution.js) | Uncategorized | Easy | `javascript` | 2026-12-24 |
 | LeetCode | [2667. Create Hello World Function](./LeetCode/General/2667-create-hello-world-function/solution.js) | Uncategorized | Easy | `javascript` | 2026-12-24 |
@@ -68,7 +69,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 | LeetCode | [2060. Check if an Original String Exists Given Two Encoded Strings](./LeetCode/Strings/2060-check-if-an-original-string-exists-given-two-encoded-strings/solution.py) | Strings | Hard | `python` | 2026-12-21 |
 | LeetCode | [2104. Sum of Subarray Ranges](./LeetCode/Arrays/2104-sum-of-subarray-ranges/solution.py) | Arrays | Medium | `python` | 2026-12-20 |
 | LeetCode | [1961. Check If String Is a Prefix of Array](./LeetCode/Arrays/1961-check-if-string-is-a-prefix-of-array/solution.py) | Arrays | Easy | `python` | 2026-12-19 |
-| LeetCode | [3500. Minimum Cost to Divide Array Into Subarrays](./LeetCode/Arrays/3500-minimum-cost-to-divide-array-into-subarrays/solution.py) | Arrays | Hard | `python` | 2026-12-18 |
 
 ## Repository Navigation
 
@@ -77,6 +77,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 ---
 
-Last updated: 2026-12-25 (UTC)
+Last updated: 2026-12-26 (UTC)
 
 <!-- dsasync:portfolio-root -->
