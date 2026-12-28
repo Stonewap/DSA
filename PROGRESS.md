@@ -2,8 +2,8 @@
 
 ## Summary
 
-- Problems archived: **48**
-- Implementations stored: **48**
+- Problems archived: **49**
+- Implementations stored: **49**
 - Platforms covered: **2**
 - Languages used: **2**
 
@@ -11,33 +11,34 @@
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 10 | 20.8% |
-| Medium | 31 | 64.6% |
-| Hard | 6 | 12.5% |
-| Unknown | 1 | 2.1% |
+| Easy | 11 | 22.4% |
+| Medium | 31 | 63.3% |
+| Hard | 6 | 12.2% |
+| Unknown | 1 | 2% |
 
 ## Topic Progress
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 29.2% |
-| Arrays | 12 | 25% |
-| Heap | 1 | 2.1% |
-| Math | 1 | 2.1% |
-| Matrix | 1 | 2.1% |
-| Strings | 9 | 18.8% |
-| Two-Pointers | 1 | 2.1% |
-| Uncategorized | 9 | 18.8% |
+| Algorithms | 14 | 28.6% |
+| Arrays | 12 | 24.5% |
+| Heap | 1 | 2% |
+| Math | 1 | 2% |
+| Matrix | 1 | 2% |
+| Strings | 9 | 18.4% |
+| Two-Pointers | 1 | 2% |
+| Uncategorized | 10 | 20.4% |
 
 ## Language Breakdown
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `javascript` | 2 | 4.2% |
-| `python` | 46 | 95.8% |
+| `javascript` | 2 | 4.1% |
+| `python` | 47 | 95.9% |
 
 ## Recent Additions
 
+- **LeetCode** — 3894. Traffic Signal Color (`python`, 2026-12-28)
 - **LeetCode** — 3964. Minimum Lights to Illuminate a Road (`python`, 2026-12-28)
 - **LeetCode** — 3842. Toggle Light Bulbs (`python`, 2026-12-26)
 - **LeetCode** — 672. Bulb Switcher II (`python`, 2026-12-25)
@@ -47,6 +48,5 @@
 - **LeetCode** — 2262. Total Appeal of A String (`python`, 2026-12-23)
 - **LeetCode** — 3545. Minimum Deletions for At Most K Distinct Characters (`python`, 2026-12-22)
 - **LeetCode** — 2060. Check if an Original String Exists Given Two Encoded Strings (`python`, 2026-12-21)
-- **LeetCode** — 2104. Sum of Subarray Ranges (`python`, 2026-12-20)
 
 Last updated: 2026-12-28 (UTC)
