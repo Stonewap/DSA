@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 51 |
-| Implementations stored | 51 |
+| Problems archived | 52 |
+| Implementations stored | 52 |
 | Platforms | 2 |
 | Languages | 2 |
 
@@ -17,10 +17,10 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 12 | 23.5% |
-| Medium | 31 | 60.8% |
-| Hard | 7 | 13.7% |
-| Unknown | 1 | 2% |
+| Easy | 13 | 25% |
+| Medium | 31 | 59.6% |
+| Hard | 7 | 13.5% |
+| Unknown | 1 | 1.9% |
 
 ## Statistics
 
@@ -32,33 +32,35 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 27.5% |
-| Arrays | 13 | 25.5% |
-| Heap | 1 | 2% |
-| Math | 1 | 2% |
-| Matrix | 1 | 2% |
-| Strings | 9 | 17.6% |
-| Two-Pointers | 1 | 2% |
-| Uncategorized | 11 | 21.6% |
+| Algorithms | 14 | 26.9% |
+| Arrays | 13 | 25% |
+| Graphs | 1 | 1.9% |
+| Heap | 1 | 1.9% |
+| Math | 1 | 1.9% |
+| Matrix | 1 | 1.9% |
+| Strings | 9 | 17.3% |
+| Two-Pointers | 1 | 1.9% |
+| Uncategorized | 11 | 21.2% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `javascript` | 2 | 3.9% |
-| `python` | 49 | 96.1% |
+| `javascript` | 2 | 3.8% |
+| `python` | 50 | 96.2% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
 | GFG | 2 |
-| LeetCode | 49 |
+| LeetCode | 50 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [1791. Find Center of Star Graph](./LeetCode/Graphs/1791-find-center-of-star-graph/solution.py) | Graphs | Easy | `python` | 2026-12-31 |
 | LeetCode | [2053. Kth Distinct String in an Array](./LeetCode/Arrays/2053-kth-distinct-string-in-an-array/solution.py) | Arrays | Easy | `python` | 2026-12-30 |
 | LeetCode | [3530. Maximum Profit from Valid Topological Order in DAG](./LeetCode/General/3530-maximum-profit-from-valid-topological-order-in-dag/solution.py) | Uncategorized | Hard | `python` | 2026-12-30 |
 | LeetCode | [3894. Traffic Signal Color](./LeetCode/General/3894-traffic-signal-color/solution.py) | Uncategorized | Easy | `python` | 2026-12-28 |
@@ -68,7 +70,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 | LeetCode | [2620. Counter](./LeetCode/General/2620-counter/solution.js) | Uncategorized | Easy | `javascript` | 2026-12-24 |
 | LeetCode | [2667. Create Hello World Function](./LeetCode/General/2667-create-hello-world-function/solution.js) | Uncategorized | Easy | `javascript` | 2026-12-24 |
 | LeetCode | [319. Bulb Switcher](./LeetCode/General/0319-bulb-switcher/solution.py) | Uncategorized | Medium | `python` | 2026-12-24 |
-| LeetCode | [2262. Total Appeal of A String](./LeetCode/Strings/2262-total-appeal-of-a-string/solution.py) | Strings | Hard | `python` | 2026-12-23 |
 
 ## Repository Navigation
 
@@ -77,6 +78,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/divyanshi_09
 
 ---
 
-Last updated: 2026-12-30 (UTC)
+Last updated: 2026-12-31 (UTC)
 
 <!-- dsasync:portfolio-root -->

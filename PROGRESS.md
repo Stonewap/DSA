@@ -2,8 +2,8 @@
 
 ## Summary
 
-- Problems archived: **51**
-- Implementations stored: **51**
+- Problems archived: **52**
+- Implementations stored: **52**
 - Platforms covered: **2**
 - Languages used: **2**
 
@@ -11,33 +11,35 @@
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 12 | 23.5% |
-| Medium | 31 | 60.8% |
-| Hard | 7 | 13.7% |
-| Unknown | 1 | 2% |
+| Easy | 13 | 25% |
+| Medium | 31 | 59.6% |
+| Hard | 7 | 13.5% |
+| Unknown | 1 | 1.9% |
 
 ## Topic Progress
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 27.5% |
-| Arrays | 13 | 25.5% |
-| Heap | 1 | 2% |
-| Math | 1 | 2% |
-| Matrix | 1 | 2% |
-| Strings | 9 | 17.6% |
-| Two-Pointers | 1 | 2% |
-| Uncategorized | 11 | 21.6% |
+| Algorithms | 14 | 26.9% |
+| Arrays | 13 | 25% |
+| Graphs | 1 | 1.9% |
+| Heap | 1 | 1.9% |
+| Math | 1 | 1.9% |
+| Matrix | 1 | 1.9% |
+| Strings | 9 | 17.3% |
+| Two-Pointers | 1 | 1.9% |
+| Uncategorized | 11 | 21.2% |
 
 ## Language Breakdown
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `javascript` | 2 | 3.9% |
-| `python` | 49 | 96.1% |
+| `javascript` | 2 | 3.8% |
+| `python` | 50 | 96.2% |
 
 ## Recent Additions
 
+- **LeetCode** — 1791. Find Center of Star Graph (`python`, 2026-12-31)
 - **LeetCode** — 2053. Kth Distinct String in an Array (`python`, 2026-12-30)
 - **LeetCode** — 3530. Maximum Profit from Valid Topological Order in DAG (`python`, 2026-12-30)
 - **LeetCode** — 3894. Traffic Signal Color (`python`, 2026-12-28)
@@ -47,6 +49,5 @@
 - **LeetCode** — 2620. Counter (`javascript`, 2026-12-24)
 - **LeetCode** — 2667. Create Hello World Function (`javascript`, 2026-12-24)
 - **LeetCode** — 319. Bulb Switcher (`python`, 2026-12-24)
-- **LeetCode** — 2262. Total Appeal of A String (`python`, 2026-12-23)
 
-Last updated: 2026-12-30 (UTC)
+Last updated: 2026-12-31 (UTC)
