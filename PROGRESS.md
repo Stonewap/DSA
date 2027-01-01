@@ -2,8 +2,8 @@
 
 ## Summary
 
-- Problems archived: **52**
-- Implementations stored: **52**
+- Problems archived: **53**
+- Implementations stored: **53**
 - Platforms covered: **2**
 - Languages used: **2**
 
@@ -11,34 +11,35 @@
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 13 | 25% |
-| Medium | 31 | 59.6% |
-| Hard | 7 | 13.5% |
+| Easy | 14 | 26.4% |
+| Medium | 31 | 58.5% |
+| Hard | 7 | 13.2% |
 | Unknown | 1 | 1.9% |
 
 ## Topic Progress
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Algorithms | 14 | 26.9% |
-| Arrays | 13 | 25% |
+| Algorithms | 14 | 26.4% |
+| Arrays | 13 | 24.5% |
 | Graphs | 1 | 1.9% |
 | Heap | 1 | 1.9% |
 | Math | 1 | 1.9% |
 | Matrix | 1 | 1.9% |
-| Strings | 9 | 17.3% |
+| Strings | 9 | 17% |
 | Two-Pointers | 1 | 1.9% |
-| Uncategorized | 11 | 21.2% |
+| Uncategorized | 12 | 22.6% |
 
 ## Language Breakdown
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
 | `javascript` | 2 | 3.8% |
-| `python` | 50 | 96.2% |
+| `python` | 51 | 96.2% |
 
 ## Recent Additions
 
+- **LeetCode** — 278. First Bad Version (`python`, 2027-01-01)
 - **LeetCode** — 1791. Find Center of Star Graph (`python`, 2026-12-31)
 - **LeetCode** — 2053. Kth Distinct String in an Array (`python`, 2026-12-30)
 - **LeetCode** — 3530. Maximum Profit from Valid Topological Order in DAG (`python`, 2026-12-30)
@@ -48,6 +49,5 @@
 - **LeetCode** — 672. Bulb Switcher II (`python`, 2026-12-25)
 - **LeetCode** — 2620. Counter (`javascript`, 2026-12-24)
 - **LeetCode** — 2667. Create Hello World Function (`javascript`, 2026-12-24)
-- **LeetCode** — 319. Bulb Switcher (`python`, 2026-12-24)
 
-Last updated: 2026-12-31 (UTC)
+Last updated: 2027-01-01 (UTC)
